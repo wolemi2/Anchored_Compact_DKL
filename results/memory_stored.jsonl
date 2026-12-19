@@ -1,0 +1,72 @@
+{"dataset": "boston", "method": "an256d_nolam", "chosen": {"family": "svgp", "feat": "res16", "kernel": "wendland", "M": 256, "reg": "nys", "objective": "pll", "lam": 0.0, "cov": "diag", "anchor": "kmeans", "lr": 0.003}, "params": 1827, "mem_unique_kb": 4204.8671875}
+{"dataset": "boston", "method": "de", "chosen": {"family": "de", "lr": 0.01}, "params": 4010, "mem_unique_kb": 1166.8359375}
+{"dataset": "boston", "method": "due", "chosen": {"family": "svgp", "feat": "res64", "kernel": "rbf", "M": 64, "objective": "elbo", "lr": 0.03}, "params": 23779, "mem_unique_kb": 3661.2734375}
+{"dataset": "boston", "method": "ppgpr", "chosen": {"family": "svgp", "feat": "mlp", "kernel": "rbf", "M": 64, "objective": "pll", "lr": 0.03}, "params": 8235, "mem_unique_kb": 2052.25}
+{"dataset": "boston", "method": "rcdkl_c", "chosen": {"family": "svgp", "feat": "res16", "kernel": "wendland", "M": 32, "reg": "nys", "objective": "pll", "lam": 0.1, "lr": 0.003}, "params": 2387, "mem_unique_kb": 932.1328125}
+{"dataset": "boston", "method": "sngp", "chosen": {"family": "sngp", "feat": "res64", "lr": 0.003}, "params": 18561, "mem_unique_kb": 18184.609375}
+{"dataset": "boston", "method": "svdkl", "chosen": {"family": "svgp", "feat": "mlp", "kernel": "rbf", "M": 64, "objective": "elbo", "lr": 0.03}, "params": 8235, "mem_unique_kb": 2045.15625}
+{"dataset": "boston", "method": "svgp", "chosen": {"family": "svgp", "feat": "id", "kernel": "rbf", "M": 64, "objective": "elbo", "lr": 0.01}, "params": 2991, "mem_unique_kb": 1428.3046875}
+{"dataset": "concrete", "method": "an256d_nolam", "chosen": {"family": "svgp", "feat": "res16", "kernel": "wendland", "M": 256, "reg": "nys", "objective": "pll", "lam": 0.0, "cov": "diag", "anchor": "kmeans", "lr": 0.03}, "params": 1747, "mem_unique_kb": 4441.0546875}
+{"dataset": "concrete", "method": "de", "chosen": {"family": "de", "lr": 0.01}, "params": 2760, "mem_unique_kb": 1238.25}
+{"dataset": "concrete", "method": "due", "chosen": {"family": "svgp", "feat": "res64", "kernel": "rbf", "M": 64, "objective": "elbo", "lr": 0.03}, "params": 23459, "mem_unique_kb": 3923.3203125}
+{"dataset": "concrete", "method": "ppgpr", "chosen": {"family": "svgp", "feat": "mlp", "kernel": "rbf", "M": 64, "objective": "pll", "lr": 0.03}, "params": 7915, "mem_unique_kb": 2208.390625}
+{"dataset": "concrete", "method": "rcdkl_c", "chosen": {"family": "svgp", "feat": "res16", "kernel": "wendland", "M": 32, "reg": "nys", "objective": "pll", "lam": 0.1, "lr": 0.03}, "params": 2307, "mem_unique_kb": 1003.0703125}
+{"dataset": "concrete", "method": "sngp", "chosen": {"family": "sngp", "feat": "res64", "lr": 0.03}, "params": 18241, "mem_unique_kb": 19187.2109375}
+{"dataset": "concrete", "method": "svdkl", "chosen": {"family": "svgp", "feat": "mlp", "kernel": "rbf", "M": 64, "objective": "elbo", "lr": 0.003}, "params": 7915, "mem_unique_kb": 2200.40625}
+{"dataset": "concrete", "method": "svgp", "chosen": {"family": "svgp", "feat": "id", "kernel": "rbf", "M": 64, "objective": "elbo", "lr": 0.03}, "params": 2666, "mem_unique_kb": 1492.484375}
+{"dataset": "energy", "method": "an256d_nolam", "chosen": {"family": "svgp", "feat": "res16", "kernel": "wendland", "M": 256, "reg": "nys", "objective": "pll", "lam": 0.0, "cov": "diag", "anchor": "kmeans", "lr": 0.003}, "params": 1747, "mem_unique_kb": 4441.0546875}
+{"dataset": "energy", "method": "de", "chosen": {"family": "de", "lr": 0.01}, "params": 2760, "mem_unique_kb": 1238.25}
+{"dataset": "energy", "method": "due", "chosen": {"family": "svgp", "feat": "res64", "kernel": "rbf", "M": 64, "objective": "elbo", "lr": 0.03}, "params": 23459, "mem_unique_kb": 3923.3203125}
+{"dataset": "energy", "method": "ppgpr", "chosen": {"family": "svgp", "feat": "mlp", "kernel": "rbf", "M": 64, "objective": "pll", "lr": 0.01}, "params": 7915, "mem_unique_kb": 2208.390625}
+{"dataset": "energy", "method": "rcdkl_c", "chosen": {"family": "svgp", "feat": "res16", "kernel": "wendland", "M": 32, "reg": "nys", "objective": "pll", "lam": 0.1, "lr": 0.01}, "params": 2307, "mem_unique_kb": 1003.0703125}
+{"dataset": "energy", "method": "sngp", "chosen": {"family": "sngp", "feat": "res64", "lr": 0.01}, "params": 18241, "mem_unique_kb": 19187.2109375}
+{"dataset": "energy", "method": "svdkl", "chosen": {"family": "svgp", "feat": "mlp", "kernel": "rbf", "M": 64, "objective": "elbo", "lr": 0.01}, "params": 7915, "mem_unique_kb": 2200.40625}
+{"dataset": "energy", "method": "svgp", "chosen": {"family": "svgp", "feat": "id", "kernel": "rbf", "M": 64, "objective": "elbo", "lr": 0.03}, "params": 2666, "mem_unique_kb": 1492.484375}
+{"dataset": "kin8nm", "method": "an256d_nolam", "chosen": {"family": "svgp", "feat": "res16", "kernel": "wendland", "M": 256, "reg": "nys", "objective": "pll", "lam": 0.0, "cov": "diag", "anchor": "kmeans", "lr": 0.01}, "params": 1747, "mem_unique_kb": 4441.0546875}
+{"dataset": "kin8nm", "method": "de", "chosen": {"family": "de", "lr": 0.03}, "params": 2760, "mem_unique_kb": 1238.25}
+{"dataset": "kin8nm", "method": "due", "chosen": {"family": "svgp", "feat": "res64", "kernel": "rbf", "M": 64, "objective": "elbo", "lr": 0.01}, "params": 23459, "mem_unique_kb": 3923.3203125}
+{"dataset": "kin8nm", "method": "ppgpr", "chosen": {"family": "svgp", "feat": "mlp", "kernel": "rbf", "M": 64, "objective": "pll", "lr": 0.03}, "params": 7915, "mem_unique_kb": 2208.390625}
+{"dataset": "kin8nm", "method": "rcdkl_c", "chosen": {"family": "svgp", "feat": "res16", "kernel": "wendland", "M": 32, "reg": "nys", "objective": "pll", "lam": 0.1, "lr": 0.01}, "params": 2307, "mem_unique_kb": 1003.0703125}
+{"dataset": "kin8nm", "method": "sngp", "chosen": {"family": "sngp", "feat": "res64", "lr": 0.003}, "params": 18241, "mem_unique_kb": 19187.2109375}
+{"dataset": "kin8nm", "method": "svdkl", "chosen": {"family": "svgp", "feat": "mlp", "kernel": "rbf", "M": 64, "objective": "elbo", "lr": 0.003}, "params": 7915, "mem_unique_kb": 2200.40625}
+{"dataset": "kin8nm", "method": "svgp", "chosen": {"family": "svgp", "feat": "id", "kernel": "rbf", "M": 64, "objective": "elbo", "lr": 0.03}, "params": 2666, "mem_unique_kb": 1492.484375}
+{"dataset": "naval", "method": "an256d_nolam", "chosen": {"family": "svgp", "feat": "res16", "kernel": "wendland", "M": 256, "reg": "nys", "objective": "pll", "lam": 0.0, "cov": "diag", "anchor": "kmeans", "lr": 0.01}, "params": 1875, "mem_unique_kb": 4509.1796875}
+{"dataset": "naval", "method": "de", "chosen": {"family": "de", "lr": 0.003}, "params": 4760, "mem_unique_kb": 1332.75}
+{"dataset": "naval", "method": "due", "chosen": {"family": "svgp", "feat": "res64", "kernel": "rbf", "M": 64, "objective": "elbo", "lr": 0.003}, "params": 23971, "mem_unique_kb": 3971.4453125}
+{"dataset": "naval", "method": "ppgpr", "chosen": {"family": "svgp", "feat": "mlp", "kernel": "rbf", "M": 64, "objective": "pll", "lr": 0.003}, "params": 8427, "mem_unique_kb": 2256.390625}
+{"dataset": "naval", "method": "rcdkl_c", "chosen": {"family": "svgp", "feat": "res16", "kernel": "wendland", "M": 32, "reg": "nys", "objective": "pll", "lam": 0.1, "lr": 0.003}, "params": 2435, "mem_unique_kb": 1039.1953125}
+{"dataset": "naval", "method": "sngp", "chosen": {"family": "sngp", "feat": "res64", "lr": 0.003}, "params": 18753, "mem_unique_kb": 19235.3359375}
+{"dataset": "naval", "method": "svdkl", "chosen": {"family": "svgp", "feat": "mlp", "kernel": "rbf", "M": 64, "objective": "elbo", "lr": 0.003}, "params": 8427, "mem_unique_kb": 2248.40625}
+{"dataset": "naval", "method": "svgp", "chosen": {"family": "svgp", "feat": "id", "kernel": "rbf", "M": 64, "objective": "elbo", "lr": 0.01}, "params": 3186, "mem_unique_kb": 1592.859375}
+{"dataset": "power", "method": "an256d_nolam", "chosen": {"family": "svgp", "feat": "res16", "kernel": "wendland", "M": 256, "reg": "nys", "objective": "pll", "lam": 0.0, "cov": "diag", "anchor": "kmeans", "lr": 0.01}, "params": 1683, "mem_unique_kb": 4406.9921875}
+{"dataset": "power", "method": "de", "chosen": {"family": "de", "lr": 0.01}, "params": 1760, "mem_unique_kb": 1191.0}
+{"dataset": "power", "method": "due", "chosen": {"family": "svgp", "feat": "res64", "kernel": "rbf", "M": 64, "objective": "elbo", "lr": 0.01}, "params": 23203, "mem_unique_kb": 3899.2578125}
+{"dataset": "power", "method": "ppgpr", "chosen": {"family": "svgp", "feat": "mlp", "kernel": "rbf", "M": 64, "objective": "pll", "lr": 0.003}, "params": 7659, "mem_unique_kb": 2184.390625}
+{"dataset": "power", "method": "rcdkl_c", "chosen": {"family": "svgp", "feat": "res16", "kernel": "wendland", "M": 32, "reg": "nys", "objective": "pll", "lam": 0.1, "lr": 0.01}, "params": 2243, "mem_unique_kb": 985.0078125}
+{"dataset": "power", "method": "sngp", "chosen": {"family": "sngp", "feat": "res64", "lr": 0.003}, "params": 17985, "mem_unique_kb": 19163.1484375}
+{"dataset": "power", "method": "svdkl", "chosen": {"family": "svgp", "feat": "mlp", "kernel": "rbf", "M": 64, "objective": "elbo", "lr": 0.003}, "params": 7659, "mem_unique_kb": 2176.40625}
+{"dataset": "power", "method": "svgp", "chosen": {"family": "svgp", "feat": "id", "kernel": "rbf", "M": 64, "objective": "elbo", "lr": 0.03}, "params": 2406, "mem_unique_kb": 1442.296875}
+{"dataset": "protein", "method": "an256d_nolam", "chosen": {"family": "svgp", "feat": "res16", "kernel": "wendland", "M": 256, "reg": "nys", "objective": "pll", "lam": 0.0, "cov": "diag", "anchor": "kmeans", "lr": 0.003}, "params": 1763, "mem_unique_kb": 4449.5703125}
+{"dataset": "protein", "method": "de", "chosen": {"family": "de", "lr": 0.01}, "params": 6010, "mem_unique_kb": 2343.8125}
+{"dataset": "protein", "method": "due", "chosen": {"family": "svgp", "feat": "res64", "kernel": "rbf", "M": 64, "objective": "elbo", "lr": 0.003}, "params": 23523, "mem_unique_kb": 3929.3359375}
+{"dataset": "protein", "method": "ppgpr", "chosen": {"family": "svgp", "feat": "mlp", "kernel": "rbf", "M": 64, "objective": "pll", "lr": 0.003}, "params": 7979, "mem_unique_kb": 2214.390625}
+{"dataset": "protein", "method": "rcdkl_c", "chosen": {"family": "svgp", "feat": "res16", "kernel": "wendland", "M": 32, "reg": "nys", "objective": "pll", "lam": 0.1, "lr": 0.01}, "params": 2323, "mem_unique_kb": 1007.5859375}
+{"dataset": "protein", "method": "sngp", "chosen": {"family": "sngp", "feat": "res64", "lr": 0.003}, "params": 18305, "mem_unique_kb": 19193.2265625}
+{"dataset": "protein", "method": "svdkl", "chosen": {"family": "svgp", "feat": "mlp", "kernel": "rbf", "M": 64, "objective": "elbo", "lr": 0.01}, "params": 7979, "mem_unique_kb": 2206.40625}
+{"dataset": "protein", "method": "svgp", "chosen": {"family": "svgp", "feat": "id", "kernel": "rbf", "M": 64, "objective": "elbo", "lr": 0.03}, "params": 2731, "mem_unique_kb": 1505.03125}
+{"dataset": "wine", "method": "an256d_nolam", "chosen": {"family": "svgp", "feat": "res16", "kernel": "wendland", "M": 256, "reg": "nys", "objective": "pll", "lam": 0.0, "cov": "diag", "anchor": "kmeans", "lr": 0.003}, "params": 1795, "mem_unique_kb": 4466.6015625}
+{"dataset": "wine", "method": "de", "chosen": {"family": "de", "lr": 0.03}, "params": 3510, "mem_unique_kb": 1273.6875}
+{"dataset": "wine", "method": "due", "chosen": {"family": "svgp", "feat": "res64", "kernel": "rbf", "M": 64, "objective": "elbo", "lr": 0.01}, "params": 23651, "mem_unique_kb": 3941.3671875}
+{"dataset": "wine", "method": "ppgpr", "chosen": {"family": "svgp", "feat": "mlp", "kernel": "rbf", "M": 64, "objective": "pll", "lr": 0.01}, "params": 8107, "mem_unique_kb": 2226.390625}
+{"dataset": "wine", "method": "rcdkl_c", "chosen": {"family": "svgp", "feat": "res16", "kernel": "wendland", "M": 32, "reg": "nys", "objective": "pll", "lam": 0.1, "lr": 0.01}, "params": 2355, "mem_unique_kb": 1016.6171875}
+{"dataset": "wine", "method": "sngp", "chosen": {"family": "sngp", "feat": "res64", "lr": 0.003}, "params": 18433, "mem_unique_kb": 19205.2578125}
+{"dataset": "wine", "method": "svdkl", "chosen": {"family": "svgp", "feat": "mlp", "kernel": "rbf", "M": 64, "objective": "elbo", "lr": 0.03}, "params": 8107, "mem_unique_kb": 2218.40625}
+{"dataset": "wine", "method": "svgp", "chosen": {"family": "svgp", "feat": "id", "kernel": "rbf", "M": 64, "objective": "elbo", "lr": 0.003}, "params": 2861, "mem_unique_kb": 1530.125}
+{"dataset": "yacht", "method": "an256d_nolam", "chosen": {"family": "svgp", "feat": "res16", "kernel": "wendland", "M": 256, "reg": "nys", "objective": "pll", "lam": 0.0, "cov": "diag", "anchor": "kmeans", "lr": 0.03}, "params": 1715, "mem_unique_kb": 3287.578125}
+{"dataset": "yacht", "method": "de", "chosen": {"family": "de", "lr": 0.003}, "params": 2260, "mem_unique_kb": 689.546875}
+{"dataset": "yacht", "method": "due", "chosen": {"family": "svgp", "feat": "res64", "kernel": "rbf", "M": 64, "objective": "elbo", "lr": 0.01}, "params": 23331, "mem_unique_kb": 2719.765625}
+{"dataset": "yacht", "method": "ppgpr", "chosen": {"family": "svgp", "feat": "mlp", "kernel": "rbf", "M": 64, "objective": "pll", "lr": 0.03}, "params": 7787, "mem_unique_kb": 1441.8203125}
+{"dataset": "yacht", "method": "rcdkl_c", "chosen": {"family": "svgp", "feat": "res16", "kernel": "wendland", "M": 32, "reg": "nys", "objective": "pll", "lam": 0.1, "lr": 0.03}, "params": 2275, "mem_unique_kb": 621.34375}
+{"dataset": "yacht", "method": "sngp", "chosen": {"family": "sngp", "feat": "res64", "lr": 0.01}, "params": 18113, "mem_unique_kb": 14930.4921875}
+{"dataset": "yacht", "method": "svdkl", "chosen": {"family": "svgp", "feat": "mlp", "kernel": "rbf", "M": 64, "objective": "elbo", "lr": 0.003}, "params": 7787, "mem_unique_kb": 1437.5078125}
+{"dataset": "yacht", "method": "svgp", "chosen": {"family": "svgp", "feat": "id", "kernel": "rbf", "M": 64, "objective": "elbo", "lr": 0.03}, "params": 2536, "mem_unique_kb": 969.8515625}
