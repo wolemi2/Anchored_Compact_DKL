@@ -1,0 +1,17 @@
+\begin{table}[t]\centering\scriptsize\setlength{\tabcolsep}{2.5pt}
+\caption{Anchors against inducing points learned in feature space (same extractor, kernel and objective) on the test partitions. Ranks are against the six baselines, $t/T$ is the mean trace gap, ``prior'' counts fits that returned the prior, and W/L and the medians $\Delta$ compare the anchors with the learned points over nine data sets. $P$ is for \texttt{boston}.}
+\label{tab:matched}
+\begin{tabular}{lrcccrrrr}
+\toprule
+Inducing points & $P$ & NLL / RMSE rank & $t/T$ & prior & W/L NLL & $\Delta$NLL & W/L RMSE & $\Delta$RMSE\,\%\\
+\midrule
+learned, $M=64$ & 2,467 & 3.11 / 4.00 & 0.137 & 0 & -- & -- & -- & --\\
+anchors, $M=64$ & 1,443 & 3.78 / 4.56 & 0.053 & 0 & 2/7 & +0.110 & 2/7 & +4.8\\
+\midrule
+learned, $M=256$ & 5,923 & 2.56 / 3.56 & 0.103 & 0 & -- & -- & -- & --\\
+anchors, $M=256$ & 1,827 & 2.33 / 3.22 & 0.058 & 0 & 4/5 & +0.014 & 4/5 & +0.1\\
+\midrule
+anchors 256 vs learned 64 & & & & & 5/4 & -0.044 & 6/3 & -3.9\\
+\bottomrule
+\end{tabular}
+\end{table}

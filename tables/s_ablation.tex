@@ -1,0 +1,20 @@
+\begin{table}[t]\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\caption{Ablation on the development partitions, one change per row. $\Delta$ is the median change from the final model over data sets (negative is better), W/L counts data sets with lower/higher NLL, ranks are among the six baselines and the variant, and $t/T$ is the mean trace gap. $P$ and memory (MB, recomputing kernel) are for \texttt{boston}.}
+\label{tab:s_abl}
+\begin{tabular}{lrrcccrr}
+\toprule
+Variant & $\Delta$NLL & $\Delta$RMSE\,\% & W/L & NLL / RMSE rank & $t/T$ & $P$ & Mem\\
+\midrule
+\model{} (final model) & +0.000 & +0.0 & -- & 1.78 / 2.44 & 0.061 & 1,827 & 2.16\\
+two-scale Wendland kernel & +0.034 & -0.3 & 4/5 & 2.22 / 2.44 & 0.064 & 1,829 & 2.31\\
+$M=128$ anchors & +0.056 & +4.0 & 1/8 & 2.33 / 3.33 & 0.056 & 1,571 & 1.18\\
+$M$ chosen on validation data & +0.000 & +0.0 & 4/3 & 1.89 / 2.67 & 0.064 & 1,827 & 2.16\\
+256 learned inducing points & -0.001 & +0.2 & 5/4 & 2.33 / 2.78 & 0.107 & 5,923 & 2.08\\
+anchors learned in input space & +0.041 & -1.7 & 3/6 & 2.67 / 2.78 & 0.084 & 5,155 & 2.23\\
+ELBO data term & +0.104 & +2.3 & 2/7 & 2.56 / 3.22 & 0.010 & 1,827 & 2.15\\
+RBF kernel & +0.002 & -1.5 & 4/5 & 2.33 / 2.11 & 0.039 & 1,827 & 5.00\\
+plain MLP extractor (no SN) & +0.551 & +6.3 & 0/9 & 4.00 / 4.33 & 0.077 & 1,283 & 1.96\\
+32 learned inducing points, full $S$ & +0.091 & +7.7 & 2/7 & 3.11 / 4.89 & 0.300 & 2,387 & 0.78\\
+\bottomrule
+\end{tabular}
+\end{table}
